@@ -1,5 +1,4 @@
-
-name: Build ItachiCord APK
+name: Build NaruRip APK
 
 on:
   workflow_dispatch:
@@ -17,8 +16,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Extract ItachiCord SRC
-        run: unzip -o ItachiCord-UI-Redesign-SRC.zip -d .
+      - name: Extract NaruRip SRC
+        run: unzip -o NaruRip_Andriod_SRC_Apk.zip -d .
 
       - uses: actions/setup-java@v4
         with:
@@ -40,6 +39,6 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: ItachiCord-APK
+          name: NaruRip-APK
           path: app/build/outputs/apk/debug/app-debug.apk
           
